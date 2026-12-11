@@ -1,6 +1,8 @@
 project:
   type: book
-  output-dir: .
+  output-dir: _site
+  resources:
+    - estructura-tema-1.html
 
 lang: es
 
@@ -65,6 +67,7 @@ book:
 format:
   html:
     theme: cosmo
+    css: [styles.css]
     toc: true
     toc-depth: 3
     number-sections: true
