@@ -1,6 +1,11 @@
-_freeze/
-
+# Salida de Quarto (se genera en CI; no versionar)
+_site/
 /.quarto/
+_freeze/
 **/*.quarto_ipynb
+__pycache__/
 .DS_Store
 **/.DS_Store
+
+# Salida de renders de ficheros sueltos
+/*_files/

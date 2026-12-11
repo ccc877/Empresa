@@ -1,0 +1,6 @@
+# Dependencias de Python para el chunk ejecutable de inversiones_1_no_ph.qmd
+# (versiones fijadas: las mismas con las que se renderiza en CI)
+numpy==2.5.5
+matplotlib==3.11.2
+ipykernel==7.4.0
+jupyter==1.1.1
