@@ -340,12 +340,55 @@ El Canvas no es una lista de comprobación; es un sistema. Por ejemplo: si la em
 
 El *Canvas* puede combinarse con otras herramientas de diseño e innovación:
 
-- **Mapa de empatía** (véase §2.6): profundiza en la perspectiva del cliente.
-- ***Visual Thinking*** (§2.9): organización de ideas mediante representaciones gráficas.
+- **Análisis DAFO** (véase §2.6): diagnostica la situación de partida de la empresa o de la idea de negocio.
+- **Mapa de empatía** (véase §2.7): profundiza en la perspectiva del cliente.
+- ***Visual Thinking*** (§2.10): organización de ideas mediante representaciones gráficas.
 - **Estrategia de océano azul**: búsqueda de espacios de mercado no disputados donde la competencia es irrelevante.
-- ***Google Trends*** (§2.10): herramienta para detectar tendencias emergentes y nichos de mercado con demanda creciente.
-- **Mapa de escenarios** (§2.11): exploración sistemática de contextos futuros posibles para testar la robustez del modelo.
+- ***Google Trends*** (§2.11): herramienta para detectar tendencias emergentes y nichos de mercado con demanda creciente.
+- **Mapa de escenarios** (§2.12): exploración sistemática de contextos futuros posibles para testar la robustez del modelo.
 
+
+## Análisis DAFO de la idea de negocio
+
+El **análisis DAFO** (también llamado matriz FODA, o *SWOT* en inglés) es una herramienta de diagnóstico estratégico que resume la situación de partida de una empresa —en este tema, de la idea de negocio que se quiere poner en marcha— en cuatro grupos de factores:
+
+- **Fortalezas**: factores **internos** positivos; aquello en lo que la empresa o el equipo emprendedor ya es bueno o tiene ventaja (p. ej., un conocimiento técnico, una patente, contactos comerciales).
+- **Debilidades**: factores **internos** negativos; carencias propias que dificultan competir (p. ej., poca financiación, falta de experiencia en ventas, dependencia de un único proveedor).
+- **Oportunidades**: factores **externos** positivos del entorno que la empresa puede aprovechar (p. ej., una tendencia de consumo al alza, una subvención, la retirada de un competidor).
+- **Amenazas**: factores **externos** negativos del entorno que pueden perjudicar a la empresa (p. ej., nuevos competidores, subida de costes, cambios normativos).
+
+|  | Factores positivos | Factores negativos |
+|:---|:---|:---|
+| **Origen interno** | **Fortalezas** | **Debilidades** |
+| **Origen externo** | **Oportunidades** | **Amenazas** |
+
+: La matriz DAFO {#tbl-dafo}
+
+Para rellenar la matriz hay que hacerse cuatro preguntas: ¿qué sabemos hacer bien y qué tenemos que nadie más tiene? (fortalezas); ¿qué nos falta o en qué fallamos? (debilidades); ¿qué cambios del entorno podemos aprovechar? (oportunidades); y ¿qué puede hacer la competencia o el entorno para perjudicarnos? (amenazas). Las oportunidades y amenazas se contrastan mejor con las herramientas de análisis del entorno ya vistas, como el análisis PESTEL o las cinco fuerzas de Porter, y con la investigación de mercado; las fortalezas y debilidades salen del inventario honesto de recursos y capacidades del proyecto (bloque 6 del *Canvas*: recursos clave).
+
+El DAFO no termina en la lista: de cruzar los cuatro grupos salen cuatro familias de estrategias:
+
+- **Estrategias FO** (fortalezas × oportunidades): usar las fortalezas para aprovechar las oportunidades. Ejemplo: si el equipo domina el marketing digital y crece la demanda de compra en línea, lanzar la venta por internet.
+- **Estrategias DO** (debilidades × oportunidades): superar las debilidades apoyándose en las oportunidades. Ejemplo: si falta financiación y hay ayudas públicas para emprendedores, solicitarlas para poder crecer.
+- **Estrategias FA** (fortalezas × amenazas): usar las fortalezas para reducir el impacto de las amenazas. Ejemplo: si aparece un competidor con precios más bajos y nuestro producto está patentado, diferenciarse por calidad y garantía en lugar de igualar el precio.
+- **Estrategias DA** (debilidades × amenazas): estrategias defensivas; reducir debilidades y evitar amenazas, incluso posponiendo o replanteando la idea si la posición es demasiado débil.
+
+::: {.callout-tip title="Ejemplo: DAFO de una idea de negocio"}
+Una emprendedora quiere abrir una cafetería de especialidad ecológica junto a una universidad:
+
+- **Fortalezas:** formación como barista, local ya alquilado a buen precio, proveedores locales conocidos.
+- **Debilidades:** sin experiencia gestionando personal, financiación justa para los primeros meses.
+- **Oportunidades:** estudiantes y profesorado cercanos, tendencia al alza del café de especialidad, posible ayuda municipal a la apertura.
+- **Amenazas:** dos cafeterías ya consolidadas en la zona, subida prevista del precio del café.
+
+De ahí puede derivar, por ejemplo, una estrategia **FO**: captar al público universitario desde la apertura (carné de estudiante con descuento, horario de estudio), y una **DO**: formarse en gestión antes de contratar, apoyándose en cursos gratuitos de la cámara de comercio.
+:::
+
+::: {.callout-warning title="Limitaciones del DAFO"}
+El DAFO es una **foto fija y subjetiva**: depende de quién lo rellena y de la información disponible en ese momento. Por eso conviene revisarlo a medida que se valida la idea —por ejemplo, con la metodología *Lean Startup*— y contrastar las oportunidades y amenazas con datos, no solo con opiniones.
+:::
+
+En síntesis, el DAFO conecta el análisis del entorno (tema 1) con el diseño del modelo de negocio: las fortalezas y debilidades alimentan los bloques de recursos y actividades clave, mientras que las oportunidades y amenazas ayudan a elegir el segmento de clientes y la propuesta de valor.
 
 ## El mapa de empatía
 
@@ -803,6 +846,7 @@ En el País Vasco existe un ecosistema muy potente para ayudar a las empresas a 
 - Los **patrones de modelos de negocio** (plataforma multilateral, modelo abierto, desagregación, gratuito…) son configuraciones recurrentes que sirven de inspiración para diseñar nuevas propuestas.
 - La metodología ***Lean Startup*** propone validar la idea de negocio con el mínimo gasto posible, a través de ciclos «crear MVP → medir → aprender», apoyada en el **desarrollo de clientes** para verificar si existe demanda real.
 - El **modelo *Canvas*** organiza el modelo de negocio en nueve bloques interrelacionados; el **mapa de empatía** profundiza en la perspectiva del cliente.
+- El **análisis DAFO** diagnostica la situación de partida (fortalezas y debilidades internas; oportunidades y amenazas externas) y permite derivar estrategias FO, DO, FA y DA para diseñar el modelo.
 - La **creatividad** sigue un proceso estructurado (Wallas: preparación, incubación, iluminación, evaluación, elaboración); el *brainstorming*, el 4×4×4 y Phillips 6/6 facilitan el trabajo grupal, mientras que SCAMPER y los seis sombreros de De Bono ofrecen pautas para explorar y analizar alternativas.
 - Herramientas como el ***Visual Thinking***, *Google Trends*, el análisis de **escenarios** y el **prototipado** permiten explorar, validar y comunicar modelos de negocio.
 - El ***storytelling*** y el ***elevator pitch*** son herramientas de comunicación esenciales para transmitir y defender una propuesta de valor.

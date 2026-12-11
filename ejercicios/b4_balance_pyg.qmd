@@ -116,7 +116,7 @@ Antes de montar el balance hay que clasificar cada elemento. Los más delicados:
 
 **Cálculo del beneficio por diferencia**
 
-$$B = TA - Capital - Reservas - PNC - PC$$
+$$B = TA - \text{Capital} - \text{Reservas} - PNC - PC$$
 
 $$B = 1.651.800 - 500.000 - 150.000 - 312.000 - 670.900 = \mathbf{18.900\ \text{€}}$$
 
@@ -155,7 +155,7 @@ FM = AC − PC = −37.100 €
 
 El enunciado no da el capital social directamente. Hay que calcularlo al final, una vez conocido el total del activo y el resto del pasivo y patrimonio neto.
 
-$$Capital = TA - Reservas - PNC - PC$$
+$$\text{Capital} = TA - \text{Reservas} - PNC - PC$$
 
 **Balance de situación**
 
@@ -180,7 +180,7 @@ $$Capital = TA - Reservas - PNC - PC$$
 | — Caja | 2.600 | | |
 | **TOTAL ACTIVO** | **876.600** | **TOTAL PN Y PASIVO** | **876.600** |
 
-$$Capital = 876.600 - 230.000 - 84.000 - 163.000 = \mathbf{399.600\ \text{€}}$$
+$$\text{Capital} = 876.600 - 230.000 - 84.000 - 163.000 = \mathbf{399.600\ \text{€}}$$
 
 :::
 

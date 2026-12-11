@@ -95,7 +95,7 @@ $$\text{Ratio de inmovilizado} = \frac{ANC}{PN + PNC} \qquad
 $$\text{Ratio de liquidez} = \frac{AC}{PC} \qquad
 \text{Ratio de garantía} = \frac{TA}{PNC + PC}$$
 
-$$\text{Ratio de tesorería} = \frac{AC - Existencias}{PC}$$
+$$\text{Ratio de tesorería} = \frac{AC - \text{Existencias}}{PC}$$
 
 | Ratio | Cálculo | Valor | Ref. | Situación |
 |:---|:---|:---:|:---:|:---:|
@@ -139,7 +139,7 @@ $$\text{Ratio de inmovilizado} = \frac{ANC}{PN + PNC} \qquad
 $$\text{Ratio de liquidez} = \frac{AC}{PC} \qquad
 \text{Ratio de garantía} = \frac{TA}{PNC + PC}$$
 
-$$\text{Ratio de tesorería} = \frac{AC - Existencias}{PC}$$
+$$\text{Ratio de tesorería} = \frac{AC - \text{Existencias}}{PC}$$
 
 | Ratio | Cálculo | Valor | Ref. | Situación |
 |:---|:---|:---:|:---:|:---:|
