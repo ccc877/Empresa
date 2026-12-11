@@ -150,7 +150,7 @@ Si los proveedores permiten aplazar el pago, hay que tener en cuenta una quinta 
 
 $$PMMf = PMMe - PM_P$$
 
-Un PMMf positivo indica cuántos días debe financiar la empresa por sí misma o mediante financiación ajena. Si es negativo, cobra sus ventas antes de pagar a los proveedores. En una empresa comercial, que no transforma materias primas, el ciclo económico se simplifica a almacenamiento de mercaderías y cobro: $PMMe_{comercial} = PM_A + PM_C$.
+Un PMMf positivo indica cuántos días debe financiar la empresa por sí misma o mediante financiación ajena. Si es negativo, cobra sus ventas antes de pagar a los proveedores. En una empresa comercial, que no transforma materias primas, el ciclo económico se simplifica a almacenamiento de mercaderías y cobro: $PMMe_{\text{comercial}} = PM_A + PM_C$.
 
 ---
 

@@ -144,11 +144,11 @@ En PMP, cada entrada obliga a recalcular el precio medio. Las salidas usan el PM
 
 *Recálculo del PMP paso a paso:*
 
-- **3 de enero:** $(10.000 + 12.000) / (500 + 500) = 22.000 / 1.000 = \mathbf{22\ €}$
-- **9 de enero:** $(22.000 + 22.000) / (1.000 + 1.000) = 44.000 / 2.000 = \mathbf{22\ €}$ (igual porque el precio de entrada coincide con el PMP)
+- **3 de enero:** $(10.000 + 12.000) / (500 + 500) = 22.000 / 1.000 = \mathbf{22\ \text{€}}$
+- **9 de enero:** $(22.000 + 22.000) / (1.000 + 1.000) = 44.000 / 2.000 = \mathbf{22\ \text{€}}$ (igual porque el precio de entrada coincide con el PMP)
 - **22 de enero:** $(27.500 + 50.000) / (1.250 + 2.500) = 77.500 / 3.750 = \mathbf{20{,}67\ \text{€}}$ (periódico: $20{,}\overline{6}$)
 - **30 de enero salida:** $1.200 \times (77.500/3.750) = \mathbf{24.800\ \text{€}}$ (calculado con precio exacto, sin redondear)
-- **30 de enero existencias:** $77.500 - 24.800 = 52.700\ €$. Equivale a calcular $2.550 \times (77.500/3.750)$ sin redondear el PMP intermedio.
+- **30 de enero existencias:** $77.500 - 24.800 = 52.700\ \text{€}$. Equivale a calcular $2.550 \times (77.500/3.750)$ sin redondear el PMP intermedio.
 
 ::: {.callout-warning title="Nota sobre el redondeo en el día 30 de enero"}
 El PMP exacto es $77.500/3.750 = 20{,}666\ldots$ €. En la ficha puede mostrarse redondeado como 20,67 €, pero los valores monetarios deben calcularse con el precio exacto: salida 24.800 € y existencias finales 52.700 €. Multiplicar 2.550 por el PMP ya redondeado daría 52.708,50 € y acumularía un error de redondeo.
@@ -214,9 +214,9 @@ El PMP exacto es $77.500/3.750 = 20{,}666\ldots$ €. En la ficha puede mostrars
 
 *Recálculo del PMP:*
 
-- **7 de mayo:** $(200 + 330) / (20 + 30) = 530 / 50 = \mathbf{10{,}60\ €}$
-- **23 de mayo:** El almacén estaba a cero, así que el PMP es simplemente el precio de la nueva compra: $275 / 25 = \mathbf{11\ €}$
-- **25 de mayo:** $(275 + 180) / (25 + 15) = 455 / 40 = \mathbf{11{,}375\ €}$
+- **7 de mayo:** $(200 + 330) / (20 + 30) = 530 / 50 = \mathbf{10{,}60\ \text{€}}$
+- **23 de mayo:** El almacén estaba a cero, así que el PMP es simplemente el precio de la nueva compra: $275 / 25 = \mathbf{11\ \text{€}}$
+- **25 de mayo:** $(275 + 180) / (25 + 15) = 455 / 40 = \mathbf{11{,}375\ \text{€}}$
 
 ::: {.callout-warning title="Almacén a cero entre operaciones"}
 Cuando el almacén llega a cero existencias (como ocurre el 15 de mayo), el PMP se «reinicia». La siguiente entrada define el nuevo PMP por sí sola, sin arrastrar lotes anteriores.

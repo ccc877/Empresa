@@ -114,11 +114,11 @@ $$FM = AC - PC = (PN + PNC) - ANC$$
 
 ### Rentabilidad y apalancamiento
 
-$$RE = \frac{BAII}{Activo\ total}\times100 \qquad RF = \frac{Beneficio\ neto}{Patrimonio\ neto}\times100$$
+$$RE = \frac{BAII}{\text{Activo total}}\times100 \qquad RF = \frac{\text{Beneficio neto}}{\text{Patrimonio neto}}\times100$$
 
 El apalancamiento financiero es positivo cuando la rentabilidad de los activos supera el coste de la deuda y el endeudamiento eleva la rentabilidad financiera, teniendo en cuenta impuestos y riesgo.
 
-$$Multiplicador\ de\ apalancamiento = \frac{Activo\ total}{PN}$$
+$$\text{Multiplicador de apalancamiento} = \frac{\text{Activo total}}{PN}$$
 
 ### Cuenta de resultados
 

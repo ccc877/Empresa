@@ -143,31 +143,31 @@ Si el proveedor pide más de 45,40 €, conviene fabricar internamente a pesar d
 
 Comprar las 10.000 maletas costaría:
 
-$$C_{compra}=10.000\times12=120.000\ €$$
+$$C_{compra}=10.000\times12=120.000\ \text{€}$$
 
 Fabricarlas antes de incluir la maquinaria costaría:
 
-$$C_{fabricación\ variable}=10.000\times8=80.000\ €$$
+$$C_{\text{fabricación variable}}=10.000\times8=80.000\ \text{€}$$
 
 La diferencia es el máximo que se puede pagar por la maquinaria:
 
-$$CF_{máximo}=120.000-80.000=\mathbf{40.000\ €}$$
+$$CF_{\text{máximo}}=120.000-80.000=\mathbf{40.000\ \text{€}}$$
 
 **b) Precio máximo del proveedor**
 
 La reducción del 25 % deja el coste variable unitario en:
 
-$$CVu'=8\times(1-0{,}25)=\mathbf{6\ €/maleta}$$
+$$CVu'=8\times(1-0{,}25)=\mathbf{6\ \text{€/maleta}}$$
 
 Con maquinaria de 40.000 €, fabricar 10.000 maletas cuesta $40.000+(6\times10.000)=100.000$ €. El precio de compra que iguala ese coste es:
 
-$$P_{max}=\frac{40.000+(6\times10.000)}{10.000}=\mathbf{10\ €/maleta}$$
+$$P_{max}=\frac{40.000+(6\times10.000)}{10.000}=\mathbf{10\ \text{€/maleta}}$$
 
 A 10 € las alternativas cuestan lo mismo. Por debajo de ese precio conviene comprar; por encima, fabricar.
 
 **c) Representación gráfica**
 
-Las rectas que se comparan son $C_{compra}=10Q$ y $C_{fabricación}=40.000+6Q$. Se cruzan en 10.000 unidades y 100.000 €.
+Las rectas que se comparan son $C_{compra}=10Q$ y $C_{\text{fabricación}}=40.000+6Q$. Se cruzan en 10.000 unidades y 100.000 €.
 
 ```{=html}
 <figure style="margin:1.5em auto;max-width:600px;">

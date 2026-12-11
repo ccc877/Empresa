@@ -47,7 +47,7 @@ Una empresa tiene costes fijos de 20 € por periodo, un coste variable de 4 €
 
 La **productividad de un factor** relaciona la producción obtenida con la cantidad de ese factor empleada. Por ejemplo, la productividad del trabajo por hora es $Q/\text{horas trabajadas}$. Para medir su variación entre dos periodos:
 
-$$\text{Tasa de variación} = \frac{Productividad_1-Productividad_0}{Productividad_0}\times 100$$
+$$\text{Tasa de variación} = \frac{\text{Productividad}_1-\text{Productividad}_0}{\text{Productividad}_0}\times 100$$
 
 Una empresa puede elevar la productividad mediante formación, tecnología, organización del trabajo, innovación, mejor mantenimiento y reducción de tiempos improductivos. Aumentar la productividad no significa necesariamente intensificar el esfuerzo: también puede consistir en producir más valor con los mismos recursos.
 

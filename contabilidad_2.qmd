@@ -242,9 +242,9 @@ Un FM positivo indica que una parte del activo corriente se financia con recurso
 
 La **rentabilidad económica (RE)** mide el rendimiento del activo con independencia de cómo se financie. La **rentabilidad financiera (RF)** mide el rendimiento neto obtenido por los propietarios sobre el patrimonio neto:
 
-$$RE=\frac{BAII}{Activo\ total}\times100 \qquad RF=\frac{Beneficio\ neto}{Patrimonio\ neto}\times100$$
+$$RE=\frac{BAII}{\text{Activo total}}\times100 \qquad RF=\frac{\text{Beneficio neto}}{\text{Patrimonio neto}}\times100$$
 
-El **apalancamiento financiero** describe cómo el uso de deuda afecta a la RF. Como indicador de estructura puede expresarse mediante el multiplicador $Activo\ total/PN=1+Deuda/PN$. En términos generales, el endeudamiento puede elevar la RF cuando la rentabilidad económica supera el coste de la deuda, pero aumenta el riesgo y puede reducirla si los intereses son elevados o cae el BAII. La comparación exacta debe mantener coherencia entre impuestos y magnitudes utilizadas.
+El **apalancamiento financiero** describe cómo el uso de deuda afecta a la RF. Como indicador de estructura puede expresarse mediante el multiplicador $\text{Activo total}/PN=1+\text{Deuda}/PN$. En términos generales, el endeudamiento puede elevar la RF cuando la rentabilidad económica supera el coste de la deuda, pero aumenta el riesgo y puede reducirla si los intereses son elevados o cae el BAII. La comparación exacta debe mantener coherencia entre impuestos y magnitudes utilizadas.
 
 Los **ratios financieros** son cocientes que relacionan magnitudes del balance o de la cuenta de pérdidas y ganancias con el fin de evaluar la situación económico-financiera de la empresa. Se agrupan en ratios de **equilibrio**, **solvencia** y **endeudamiento**.
 

@@ -84,7 +84,7 @@ Despejando, $1+TIR=1.100/1.000=1{,}10$, por lo que **TIR = 10 %**. Como supera l
 
 El VAN al 8 % es:
 
-$$VAN=-1.000+\frac{1.100}{1{,}08}=18{,}52\,€$$
+$$VAN=-1.000+\frac{1.100}{1{,}08}=18{,}52\,\text{€}$$
 
 El **VAN de 18,52 €** expresa el valor absoluto que añade el proyecto; la **TIR del 10 %** expresa su rentabilidad relativa. Ambos criterios llevan aquí a aceptar la inversión.
 
@@ -98,9 +98,9 @@ El **VAN de 18,52 €** expresa el valor absoluto que añade el proyecto; la **T
 
 La tasa de actualización por Fisher es $k=0{,}08+0{,}03+(0{,}08\times0{,}03)=0{,}1124$, es decir, 11,24 %.
 
-$$VAN_A=-200.000+\frac{60.000}{1{,}1124}+\frac{100.000}{1{,}1124^2}+\frac{110.000}{1{,}1124^3}=14.661{,}42\,€$$
+$$VAN_A=-200.000+\frac{60.000}{1{,}1124}+\frac{100.000}{1{,}1124^2}+\frac{110.000}{1{,}1124^3}=14.661{,}42\,\text{€}$$
 
-$$VAN_B=-300.000+\frac{120.000}{1{,}1124}+\frac{135.000}{1{,}1124^2}+\frac{130.000}{1{,}1124^3}=11.412{,}58\,€$$
+$$VAN_B=-300.000+\frac{120.000}{1{,}1124}+\frac{135.000}{1{,}1124^2}+\frac{130.000}{1{,}1124^3}=11.412{,}58\,\text{€}$$
 
 Ambos VAN son positivos; por VAN se elige A, que crea más valor actual. Para el pay-back, A recupera los 40.000 € pendientes durante el tercer año: $40.000/110.000\times12=4{,}36$ meses; total, 2 años y 4,36 meses. B recupera los 45.000 € pendientes durante el tercer año: $45.000/130.000\times12=4{,}15$ meses; total, 2 años y 4,15 meses. El pay-back favorece B, aunque la diferencia es pequeña. Como los criterios discrepan, el VAN es más completo para elegir entre proyectos excluyentes.
 

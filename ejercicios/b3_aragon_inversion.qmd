@@ -11,7 +11,7 @@ Se pide: a) calcular los flujos netos de caja; b) calcular los VAN y recomendar 
 
 ::: {.callout-tip title="Solución comentada" collapse="true"}
 
-**a) Flujos netos de caja** ($FNC_t = Cobros_t - Pagos_t$):
+**a) Flujos netos de caja** ($FNC_t = \text{Cobros}_t - \text{Pagos}_t$):
 
 | Proyecto | Año 1 | Año 2 | Año 3 | Año 4 |
 |:---|---:|---:|---:|---:|
@@ -22,12 +22,12 @@ Se pide: a) calcular los flujos netos de caja; b) calcular los VAN y recomendar 
 
 $$VAN=-D_0+\sum_{t=1}^{n}\frac{FNC_t}{(1+k)^t}$$
 
-- Ibuprofeno: **1.161,16 €**.
+- Ibuprofeno: **1.159,96 €**.
 - Paracetamol: **2.185,02 €**.
 
 Ambos VAN son positivos y, por tanto, ambos proyectos crean valor según este criterio. Se recomienda **Paracetamol**, cuyo VAN es mayor.
 
-**c)** Para igualar el VAN de Paracetamol, el flujo del cuarto año de Ibuprofeno debe ser **31.518,94 €**. Para que resulte preferible, debe superar esa cifra.
+**c)** Para igualar el VAN de Paracetamol, el flujo del cuarto año de Ibuprofeno debe ser **31.518,93 €**. Para que resulte preferible, debe superar esa cifra.
 
 **d)** La afirmación no es correcta. *Lean startup* propone probar pronto las hipótesis del negocio con versiones o lotes pequeños —por ejemplo, un producto mínimo viable— y aprender de la respuesta real del mercado. No exige esperar a tener certeza del éxito antes de lanzar a gran escala; busca reducir la incertidumbre antes de comprometer más recursos.
 

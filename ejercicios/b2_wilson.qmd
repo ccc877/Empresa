@@ -219,17 +219,17 @@ Datos: $D=2.000$ dispositivos/año, $s=2$ €/pedido, $g=5$ €/dispositivo·añ
 
 **a) Cantidad óptima**
 
-$$Q^* = \sqrt{\frac{2sD}{g}} = \sqrt{\frac{2\cdot2\cdot2.000}{5}} = \mathbf{40\ dispositivos}$$
+$$Q^* = \sqrt{\frac{2sD}{g}} = \sqrt{\frac{2\cdot2\cdot2.000}{5}} = \mathbf{40\ \text{dispositivos}}$$
 
 **b) Costes anuales**
 
-$$N = \frac{D}{Q^*} = \frac{2.000}{40} = 50\ pedidos$$
+$$N = \frac{D}{Q^*} = \frac{2.000}{40} = 50\ \text{pedidos}$$
 
-$$C_{pedido} = sN = 2\cdot50 = \mathbf{100\ €}$$
+$$C_{pedido} = sN = 2\cdot50 = \mathbf{100\ \text{€}}$$
 
 El stock medio es $Q^*/2+ss=20+60=80$ dispositivos. Por tanto:
 
-$$C_{almacenamiento} = g\left(\frac{Q^*}{2}+ss\right)=5\cdot80=\mathbf{400\ €}$$
+$$C_{almacenamiento} = g\left(\frac{Q^*}{2}+ss\right)=5\cdot80=\mathbf{400\ \text{€}}$$
 
 De esos 400 €, 100 € corresponden al stock cíclico ($gQ^*/2$) y 300 € al stock de seguridad ($g\,ss$). Se comprueba así que, en el óptimo, se igualan los costes de pedido y de almacenamiento variables; el coste del stock de seguridad se añade aparte.
 
@@ -257,13 +257,13 @@ Datos: $D=281.250$ motores/año, $s=800$ €/pedido y $g=0{,}50$ €/motor·año
 
 **a) Cantidad óptima**
 
-$$Q^* = \sqrt{\frac{2sD}{g}} = \sqrt{\frac{2\cdot800\cdot281.250}{0{,}50}} = \sqrt{900.000.000} = \mathbf{30.000\ motores}$$
+$$Q^* = \sqrt{\frac{2sD}{g}} = \sqrt{\frac{2\cdot800\cdot281.250}{0{,}50}} = \sqrt{900.000.000} = \mathbf{30.000\ \text{motores}}$$
 
 **b) Frecuencia y tiempo entre pedidos**
 
-$$N = \frac{D}{Q^*} = \frac{281.250}{30.000} = \mathbf{9{,}375\ pedidos/año}$$
+$$N = \frac{D}{Q^*} = \frac{281.250}{30.000} = \mathbf{9{,}375\ \text{pedidos/año}}$$
 
-$$T = \frac{360}{N} = \frac{360}{9{,}375} = \mathbf{38{,}4\ días}$$
+$$T = \frac{360}{N} = \frac{360}{9{,}375} = \mathbf{38{,}4\ \text{días}}$$
 
 **c) Interpretación**
 

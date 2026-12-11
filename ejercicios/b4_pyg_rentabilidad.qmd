@@ -15,9 +15,9 @@
 
 **Rentabilidades**
 
-$$RE = \frac{BAII}{Activo\ total} \times 100
+$$RE = \frac{BAII}{\text{Activo total}} \times 100
 \qquad
-RF = \frac{Beneficio\ neto}{Patrimonio\ neto} \times 100$$
+RF = \frac{\text{Beneficio neto}}{\text{Patrimonio neto}} \times 100$$
 
 La **rentabilidad económica (RE)** mide el rendimiento generado por los activos antes de intereses e impuestos. La **rentabilidad financiera (RF)** mide el rendimiento neto obtenido por cada euro de patrimonio neto.
 
@@ -84,7 +84,7 @@ Por cada 100 € de patrimonio neto, la empresa obtiene 22 € de beneficio neto
 La deuda es 4.500.000 − 2.500.000 = 2.000.000 €. Los intereses ascienden a 2.000.000 × 10 % = 200.000 €.
 
 $$BAI = 500.000 - 200.000 = 300.000\ \text{€}$$
-$$Impuesto = 300.000 \times 25\% = 75.000\ \text{€}$$
+$$\text{Impuesto} = 300.000 \times 25\% = 75.000\ \text{€}$$
 $$BN = 300.000 - 75.000 = 225.000\ \text{€}$$
 
 $$RE = \frac{500.000}{4.500.000} \times 100 = 11{,}11\%$$

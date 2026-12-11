@@ -49,7 +49,7 @@ El valor de la fábrica incluye el terreno: construcciones = 288.300 − 108.000
 
 Comprobación del pasivo corriente: 43.800 + 780 + 17.700 + 32.250 + 15.000 + 68.550 = 178.080 €.
 
-$$Capital = 475.880 - 32.250 - 105.000 - 178.080 = 160.550\ \text{€}$$
+$$\text{Capital} = 475.880 - 32.250 - 105.000 - 178.080 = 160.550\ \text{€}$$
 
 **Fondo de maniobra**
 
@@ -118,7 +118,7 @@ El fondo de maniobra es negativo: 45.250 € del activo no corriente se financia
 | Bancos y caja | 8.600 | Hacienda y Seguridad Social | 2.500 |
 | **Total activo** | **250.100** | **Total patrimonio neto y pasivo** | **250.100** |
 
-$$Capital = 250.100 - 5.000 - 80.000 - 21.000 = 144.100\ \text{€}$$
+$$\text{Capital} = 250.100 - 5.000 - 80.000 - 21.000 = 144.100\ \text{€}$$
 
 $$FM = AC - PC = 19.600 - 21.000 = -1.400\ \text{€}$$
 
@@ -236,7 +236,7 @@ Del local, 30.000 € corresponden al terreno y 120.000 € a la construcción. 
 | Bancos y caja | 8.600 | **Total patrimonio neto y pasivo** | **190.100** |
 | **Total activo** | **190.100** |  |  |
 
-$$Capital = 190.100 - 80.000 - 21.000 - 5.000 = 84.100\ \text{€}$$
+$$\text{Capital} = 190.100 - 80.000 - 21.000 - 5.000 = 84.100\ \text{€}$$
 
 $$FM = AC - PC = 23.600 - 21.000 = 2.600\ \text{€}$$
 
@@ -277,7 +277,7 @@ La empresa mantiene un FM positivo pequeño y garantía suficiente, pero depende
 | Bancos y caja | 104.000 |  |  |
 | **Total activo** | **534.500** | **Total patrimonio neto y pasivo** | **534.500** |
 
-$$Capital = 534.500 - 55.000 - 11.000 - 25.000 - 75.500 = 368.000\ \text{€}$$
+$$\text{Capital} = 534.500 - 55.000 - 11.000 - 25.000 - 75.500 = 368.000\ \text{€}$$
 
 $$FM = AC - PC = 243.000 - 75.500 = 167.500\ \text{€}$$
 

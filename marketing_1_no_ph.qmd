@@ -1,5 +1,11 @@
 # Marketing
 
+## ¿Qué es el marketing?
+
+El **marketing** es la función empresarial que se ocupa de conocer lo que necesitan y desean los consumidores y de ofrecerles productos o servicios que satisfagan esas necesidades mejor que la competencia, creando valor para el cliente y, a la vez, un beneficio para la empresa.
+
+No es solo vender o hacer publicidad: esas son dos de sus tareas, pero el marketing empieza antes de fabricar el producto —al investigar el mercado y decidir a qué clientes dirigirse— y continúa después de la venta, al mantener la relación con el cliente. Para cumplir esa función, la empresa combina cuatro instrumentos —**producto**, **precio**, **distribución** y **promoción** (las 4P)— que se desarrollan en este tema.
+
 ## Mercado y función comercial
 
 Desde el punto de vista comercial, un **mercado** es el grupo de consumidores que, con una misma necesidad, quieren satisfacerla y tienen capacidad de pago.

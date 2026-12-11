@@ -124,4 +124,4 @@ Como recomendación, la empresa debería [mantener su actual política financier
 | Endeudamiento | $(PNC+PC)/PN$ | $0{,}5$–$1{,}2$ | Estructura sana | Exceso de deuda o de autonomía |
 | Liquidez | $AC/PC$ | $>1$ | Paga deudas C/P | Riesgo suspensión pagos |
 | Garantía | $A/(PNC+PC)$ | $>1$ | Solvencia L/P | Riesgo quiebra |
-| Tesorería | $(AC-Exist.)/PC$ | $>1$ | Paga sin vender stock | Riesgo suspensión inmediata |
+| Tesorería | $(AC-\text{Exist.})/PC$ | $>1$ | Paga sin vender stock | Riesgo suspensión inmediata |
