@@ -6,6 +6,8 @@
 <title>Modelo de Wilson</title>
 <style>
   body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;margin:0;padding:16px;background:#fff;color:#111}
+  html[data-theme="dark"] body{background:#141b24;color:#e6edf3}
+  html[data-theme="dark"] canvas{border-color:#3a4756}
   .wrap{max-width:900px;margin:0 auto}
   h1{font-size:1.15rem;margin:0 0 10px}
   .ctrl{display:flex;gap:18px;flex-wrap:wrap;margin-bottom:10px}
@@ -34,6 +36,8 @@ const cv = $('c'), ctx = cv.getContext('2d');
 
 // Colores como en la imagen original
 const COL = { total:'#e60000', alm:'#00b0f0', ped:'#ed7d31', eje:'#000', guia:'#9b30ff' };
+let temaOscuro = false;
+const fondo = () => temaOscuro ? '#141b24' : '#fff';
 
 function draw(){
   const D = +$('D').value, s = +$('s').value, g = +$('g').value, SS = +$('SS').value;
@@ -56,7 +60,7 @@ function draw(){
   const Y = c => m.t + ph - c/Ymax*ph;
 
   ctx.clearRect(0,0,W,H);
-  ctx.fillStyle = '#fff'; ctx.fillRect(0,0,W,H);
+  ctx.fillStyle = fondo(); ctx.fillRect(0,0,W,H);
   ctx.font = '28px system-ui, sans-serif';
 
   // Ejes con flechas
@@ -98,10 +102,10 @@ function draw(){
   // Puntos: mínimo del coste total (rojo) y cruce pedido/almacén (negro)
   const dot = (x,y,c) => { ctx.fillStyle=c; ctx.beginPath(); ctx.arc(x,y,16,0,Math.PI*2); ctx.fill(); };
   dot(X(Qs), Y(Ctot(Qs)), '#f00');
-  dot(X(Qs), Y(Cped(Qs)), '#000');
+  dot(X(Qs), Y(Cped(Qs)), COL.eje);
 
   // Etiqueta Q*
-  ctx.fillStyle = '#000'; ctx.font = 'bold 44px system-ui, sans-serif';
+  ctx.fillStyle = COL.eje; ctx.font = 'bold 44px system-ui, sans-serif';
   ctx.textAlign = 'center'; ctx.fillText('Q*', X(Qs), m.t+ph+50); ctx.textAlign = 'left';
 
   // Etiquetas de curvas
@@ -121,6 +125,17 @@ function draw(){
 
 ['D','s','g','SS'].forEach(id => $(id).addEventListener('input', draw));
 draw();
+
+// Tema comunicado por la página padre (postMessage): al abrir esta página
+// sola se avisa al padre, si lo hay, para que nos diga el tema vigente.
+window.addEventListener('message', function (ev) {
+  if (!ev.data || ev.data.tipo !== 'tema-iframe') return;
+  temaOscuro = ev.data.tema === 'dark';
+  document.documentElement.setAttribute('data-theme', ev.data.tema);
+  COL.eje = temaOscuro ? '#e6edf3' : '#000';
+  draw();
+});
+window.parent.postMessage({ tipo: 'tema-iframe-listo' }, '*');
 </script>
 </body>
 </html>

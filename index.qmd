@@ -2,7 +2,12 @@
 
 Vivimos en un entorno económico y tecnológico que cambia a una velocidad de vértigo. Las profesiones del futuro exigirán capacidad de adaptación, pensamiento crítico y, sobre todo, iniciativa. Precisamente de eso trata este libro: de entender cómo las personas y las organizaciones transforman ideas en proyectos reales que aportan valor a la sociedad.
 
-### ¿Qué vamos a aprender en este curso?
+::: {.resource-navigation}
+<p><a href="empresa.html">Apuntes</a></p>
+<p><a href="ejercicios/index.html">Ejercicios</a></p>
+:::
+
+## ¿Qué vamos a aprender en este curso?
 
 A lo largo de estos apuntes dejaremos atrás la visión tradicional de la empresa como una simple fábrica de hacer dinero. Abordaremos el mundo empresarial desde una perspectiva moderna, ágil y sostenible. 
 
@@ -13,7 +18,7 @@ El contenido está estructurado para llevaros desde los conceptos económicos m�
 3. **Las áreas funcionales:** Nos meteremos en las "tripas" de la empresa para ver cómo se organizan sus recursos humanos, cómo se financia, cómo produce y cómo utiliza el marketing para llegar a sus clientes.
 4. **Sostenibilidad y ética:** Analizaremos el impacto social y medioambiental de las decisiones empresariales, entendiendo que hoy en día no hay negocio viable si no es también responsable.
 
-### ¿Cómo usar estos apuntes?
+## ¿Cómo usar estos apuntes?
 
 Estos materiales han sido diseñados para ser claros y directos. A lo largo del texto encontraréis diferentes recursos visuales que os ayudarán a estudiar:
 

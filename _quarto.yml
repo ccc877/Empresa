@@ -6,10 +6,69 @@ project:
 
 lang: es
 
+include-in-header:
+  text: |
+    <script>
+    (function () {
+      // Aviso del tema a los iframes (p. ej. el interactivo de Wilson): un
+      // iframe no hereda el tema del padre, así que se le comunica por
+      // postMessage cuando cambia.
+      function avisarIframes() {
+        var tema = document.documentElement.getAttribute("data-bs-theme");
+        if (!tema) return;
+        var marcos = document.querySelectorAll("iframe");
+        for (var i = 0; i < marcos.length; i++) {
+          try { marcos[i].contentWindow.postMessage({ tipo: "tema-iframe", tema: tema }, "*"); }
+          catch (e) {}
+        }
+      }
+      window.addEventListener("message", function (ev) {
+        if (ev.data && ev.data.tipo === "tema-iframe-listo") avisarIframes();
+      });
+
+      // Si Quarto no coloca el conmutador en la barra lateral (proyectos
+      // book sin navbar), se crea ahí mismo con la clase de Quarto para
+      // que herede icono y estado. Nunca en la barra superior secundaria:
+      // se oculta a partir de 992px.
+      function ponerConmutador() {
+        if (window.document.querySelector(".quarto-color-scheme-toggle")) return;
+        var titulo = window.document.querySelector(".sidebar-title");
+        if (!titulo) return;
+        var herramientas = window.document.querySelector(".sidebar-tools-main");
+        if (!herramientas) {
+          herramientas = window.document.createElement("div");
+          herramientas.className = "sidebar-tools-main";
+          titulo.appendChild(herramientas);
+        }
+        var a = window.document.createElement("button");
+        var icono = window.document.createElement("i");
+        a.type = "button";
+        a.className = "quarto-color-scheme-toggle quarto-navigation-tool px-1";
+        a.setAttribute("role", "switch");
+        a.setAttribute("aria-checked", "false");
+        a.title = "Alternar modo oscuro";
+        a.setAttribute("aria-label", "Alternar modo oscuro");
+        a.onclick = function () {
+          try { window.quartoToggleColorScheme(); } catch (e) {}
+          return false;
+        };
+        icono.className = "bi";
+        a.appendChild(icono);
+        herramientas.appendChild(a);
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        ponerConmutador();
+        avisarIframes();
+        new MutationObserver(avisarIframes).observe(document.documentElement,
+          { attributes: true, attributeFilter: ["data-bs-theme", "data-theme"] });
+      });
+    })();
+    </script>
+
 book:
-  title: "Empresa y diseño de modelos de negocio — 2.º Bachillerato"
-  author: "Guillermo"
-  date: today
+  title: "Empresa y diseño de modelos de negocio"
+  subtitle: "2.º de Bachillerato"
   page-navigation: false
   chapters:
     - index.qmd
@@ -66,7 +125,10 @@ book:
 
 format:
   html:
-    theme: cosmo
+    # Modo oscuro nativo de Quarto: un tema por modo (claro y oscuro).
+    theme:
+      light: cosmo
+      dark: darkly
     css: [styles.css]
     toc: true
     toc-depth: 3
